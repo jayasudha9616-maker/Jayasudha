@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <title>Untitled</title>
+  
+
+</head>
+<body>
+<!-- partial:index.partial.html -->
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Beautician Portfolio</title>
+
+  <style>
+
+    /* ===== Reset ===== */
+
+    * {
+
+      margin: 0;
+
+      padding: 0;
+
+      box-sizing: border-box;
+
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+    }
+
+    body {
+
+      background: #fffafc;
+
+      color: #333;
+
+      line-height: 1.6;
+
+    }
+
+    /* ===== Header ===== */
+
+    header {
+
+      background: #ffb6c1;
+
+      padding: 15px 30px;
+
+      display: flex;
+
+      justify-content: space-between;
+
+      align-items: center;
+
+      position: sticky;
+
+      top: 0;
+
+      z-index: 1000;
+
+    }
+
+    header h1 {
+
+      color: #fff;
+
+      font-size: 24px;
+
+    }
+
+    nav a {
+
+      color: #fff;
+
+      margin-left: 20px;
+
+      text-decoration: none;
+
+      font-weight: bold;
+
+      transition: color 0.3s;
+
+    }
+
+    nav a:hover {
+
+      color: #333;
+
+    }
+
+    /* ===== Hero ===== */
+
+    .hero {
+
+      background: url('https://images.unsplash.com/photo-1596464716127-f2f9d3d2c50c') no-repeat center/cover;
+
+      height: 90vh;
+
+      display: flex;
+
+      justify-content: center;
+
+      align-items: center;
+
+      color: white;
+
+      text-align: center;
+
+    }
+
+    .hero h2 {
+
+      font-size: 48px;
+
+      margin-bottom: 15px;
+
+    }
+
+    .hero p {
+
+      font-size: 20px;
+
+      margin-bottom: 25px;
+
+    }
+
+    .btn {
+
+      padding: 12px 25px;
+
+      background: #ff69b4;
+
+      color: white;
+
+      border: none;
+
+      border-radius: 25px;
+
+      font-size: 16px;
+
+      cursor: pointer;
+
+      transition: 0.3s;
+
+    }
+
+    .btn:hover {
+
+      background: #e75480;
+
+    }
+
+    /* ===== Sections ===== */
+
+    section {
+
+      padding: 60px 20px;
+
+      max-width: 1100px;
+
+      margin: auto;
+
+    }
+
+    section h2 {
+
+      text-align: center;
+
+      font-size: 32px;
+
+      margin-bottom: 20px;
+
+      color: #e75480;
+
+    }
+
+    section p {
+
+      text-align: center;
+
+      max-width: 700px;
+
+      margin: 0 auto 30px;
+
+    }
+
+    /* ===== Services ===== */
+
+    .services {
+
+      display: grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+      gap: 20px;
+
+    }
+
+    .service-card {
+
+      background: #fff;
+
+      padding: 20px;
+
+      border-radius: 15px;
+
+      text-align: center;
+
+      box-shadow: 0px 4px 6px rgba(0,0,0,0.1);
+
+      transition: transform 0.3s;
+
+    }
+
+    .service-card:hover {
+
+      transform: translateY(-5px);
+
+    }
+
+    /* ===== Portfolio ===== */
+
+    .portfolio-gallery {
+
+      display: grid;
+
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+
+      gap: 15px;
+
+    }
+
+    .portfolio-gallery img {
+
+      width: 100%;
+
+      border-radius: 10px;
+
+      transition: transform 0.3s;
+
+    }
+
+    .portfolio-gallery img:hover {
+
+      transform: scale(1.05);
+
+    }
+
+    /* ===== Contact ===== */
+
+    form {
+
+      display: flex;
+
+      flex-direction: column;
+
+      max-width: 500px;
+
+      margin: auto;
+
+    }
+
+    form input, form textarea {
+
+      padding: 12px;
+
+      margin-bottom: 15px;
+
+      border: 1px solid #ccc;
+
+      border-radius: 8px;
+
+    }
+
+    form button {
+
+      background: #e75480;
+
+      color: white;
+
+      border: none;
+
+      padding: 12px;
+
+      border-radius: 25px;
+
+      cursor: pointer;
+
+    }
+
+    form button:hover {
+
+      background: #c71585;
+
+    }
+
+    /* ===== Footer ===== */
+
+    footer {
+
+      text-align: center;
+
+      padding: 20px;
+
+      background: #ffb6c1;
+
+      color: #fff;
+
+      margin-top: 40px;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <!-- Header -->
+
+  <header>
+
+    <h1>Beautician Portfolio</h1>
+
+    <nav>
+
+      <a href="#about">About</a>
+
+      <a href="#services">Services</a>
+
+      <a href="#portfolio">Portfolio</a>
+
+      <a href="#contact">Contact</a>
+
+    </nav>
+
+  </header>
+
+  <!-- Hero -->
+
+  <section class="hero">
+
+    <div>
+
+      <h2>Welcome to My Beauty World</h2>
+
+      <p>Makeup • Hair Styling • Skincare</p>
+
+      <button class="btn" onclick="scrollToContact()">Book Now</button>
+
+    </div>
+
+  </section>
+
+  <!-- About -->
+
+  <section id="about">
+
+    <h2>About Me</h2>
+
+    <p>
+
+      I am a professional beautician with years of experience in makeup, hair styling, and skincare. 
+
+      My goal is to help you feel confident and look your absolute best for every occasion.
+
+    </p>
+
+  </section>
+
+  <!-- Services -->
+
+  <section id="services">
+
+    <h2>My Services</h2>
+
+    <div class="services">
+
+      <div class="service-card">
+
+        <h3>Bridal Makeup</h3>
+
+        <p>Stunning looks for your big day, designed to last all day long.</p>
+
+      </div>
+
+      <div class="service-card">
+
+        <h3>Hair Styling</h3>
+
+        <p>Trendy and elegant hairstyles to match your personality and outfit.</p>
+
+      </div>
+
+      <div class="service-card">
+
+        <h3>Skincare</h3>
+
+        <p>Facials and treatments to keep your skin glowing and healthy.</p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Portfolio -->
+
+  <section id="portfolio">
+
+    <h2>My Work</h2>
+
+    <div class="portfolio-gallery">
+
+      <img src="https://images.unsplash.com/photo-1600181954810-6f3b22e2cc7d" alt="Makeup Work">
+
+      <img src="https://images.unsplash.com/photo-1582095133179-bfd08e2fc6b3" alt="Hair Styling">
+
+      <img src="https://images.unsplash.com/photo-1596464716127-f2f9d3d2c50c" alt="Skincare">
+
+    </div>
+
+  </section>
+
+  <!-- Contact -->
+
+  <section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <form onsubmit="return sendMessage(event)">
+
+      <input type="text" id="name" placeholder="Your Name" required>
+
+      <input type="email" id="email" placeholder="Your Email" required>
+
+      <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+
+      <button type="submit">Send Message</button>
+
+    </form>
+
+  </section>
+
+  <!-- Footer -->
+
+  <footer>
+
+    <p>&copy; 2025 Beautician Portfolio | All Rights Reserved</p>
+
+  </footer>
+
+  <!-- JavaScript -->
+
+  <script>
+
+    function scrollToContact() {
+
+      document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+
+    }
+
+    function sendMessage(event) {
+
+      event.preventDefault();
+
+      const name = document.getElementById("name").value;
+
+      alert("Thank you " + name + "! Your message has been sent.");
+
+      document.querySelector("form").reset();
+
+      return false;
+
+    }
+
+  </script>
+
+</body>
+
+</html>
+<!-- partial -->
+  
+</body>
+</html>
